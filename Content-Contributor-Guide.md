@@ -8,11 +8,11 @@ Interested in contributing? You'll need the following things:
 ### 'What do you mean I have to use a text editor?'
 Content on the site is composed of an enhanced form of text files called *markdown* files. Here's what one looks like:
 
-![markdown example](img/doc/markdown_example.png)
+![markdown example](https://github.com/sfuco/sfuco-site/blob/master/img/doc/markdown_example.png)
 
 And here's what it'll look like on the site:
 
-![markdown example](img/doc/markdown_example_result.png)
+![markdown example](https://github.com/sfuco/sfuco-site/blob/master/img/doc/markdown_example_result.png)
 
 
 Neat huh?
@@ -27,7 +27,7 @@ All posts have to follow this file naming convention: **yyyy-mm-dd-title.md** or
 #### 2. The Mechanics
 If you remember from the example above, the post contained a header section that looked like this:
 
-![yaml example](img/doc/yaml.png)
+![yaml example](https://github.com/sfuco/sfuco-site/blob/master/img/doc/yaml.png)
 
 This header is known as *YAML Front Matter* (YAML stands for 'Yet Another Markup Language' if you're that curious). The *tags* enclosed between the three dashes on the top and bottom represent the post's metadata used in formatting purposes in the actual webpage.
 
