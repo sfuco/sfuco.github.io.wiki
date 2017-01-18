@@ -5,4 +5,4 @@ You've found the wiki for the SFUCO webpage!
 Are you looking to write news posts for the site? Read the [guide](https://github.com/sfuco/sfuco-site/wiki/Content-Contributor-Guide) here.
 
 ## For Devs
-It's dangerous to go alone - take [this]()!
+It's dangerous to go alone - take [this](https://github.com/sfuco/sfuco-site/wiki/Developer-Guide)!
