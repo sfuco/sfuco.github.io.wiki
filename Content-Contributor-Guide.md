@@ -1,4 +1,4 @@
-#Content Contributor's Guide
+# Content Contributor's Guide
 ## Getting Started
 Interested in contributing? You'll need the following things:
 - A text editor (like [Atom](https://atom.io/))
