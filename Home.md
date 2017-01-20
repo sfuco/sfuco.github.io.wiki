@@ -7,4 +7,4 @@ Are you looking to write news posts for the site? Read the [guide](https://githu
 ## For Devs
 It's dangerous to go alone - start with [this](https://github.com/sfuco/sfuco-site/wiki/Developer-Guide)!
 
-Once you're acquainted, check out the issues tab for some things you can help out with.
+Once you're acquainted, check out the [issues](https://github.com/sfuco/sfuco-site/issues) tab for some things you can help out with.
