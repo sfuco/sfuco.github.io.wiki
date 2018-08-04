@@ -1,5 +1,5 @@
 # Overview
-Are you interested in writing content for the SFUCO website (or are being forced to)? Then this guide is for you! Note that this guide only covers how to *create* posts. If you're looking for help on how to publish/remove/edit posts, see the [Content Management Guide]()!
+Are you interested in writing **posts** for the SFUCO website (or are being forced to)? Then this guide is for you! Note that this guide only covers how to *create* posts. If you're looking for help on how to publish/remove/edit posts, see the [Content Management Guide]()!
 
 # Sections
 - Getting Started
@@ -12,7 +12,7 @@ Are you interested in writing content for the SFUCO website (or are being forced
 - *Aside*: How the sfuco.ca content works / "Why do I have to use a text editor"
 
 # Getting Started
-You'll need the following to work with the content on the website:
+You'll need the following to write posts:
 - A **text editor**. While you can technically use the built-in notepad on your computer, it won't be a pretty experience. Some free and better ones are listed below:
   - [Atom](https://atom.io/)
   - [VS Code](https://code.visualstudio.com/)
