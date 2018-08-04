@@ -91,7 +91,7 @@ Virtually all of the content on the website is stored in [markdown](https://en.w
 
 Not too complicated, huh? When someone goes through the website and clicks the link for that post, their web browser will receive the markdown file above and process it. Here's what they'll end up seeing after all that:
 
-![Markdown Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/markdown_example.png)
+![Markdown Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/news_post_example.png)
 
 You might be asking why you couldn't just use something like Microsoft Word. The problem with Word is that it's a word *processor*. Word processors provide a lot of functionality for composing documents and to keep things tidy, they encode a lot of special metadata in the background. A lot of this metadata stored in word documents/files can actually only be used by word processors (which is why you can't open a .doc/.docx file on just *any* computer)! So if you hand a word document to the website, it wouldn't be able to understand it.
 
