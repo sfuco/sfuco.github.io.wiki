@@ -1,9 +1,7 @@
-# Content Contributor Guide
-
-## Overview
+# Overview
 Are you interested in writing content for the SFUCO website (or are being forced to)? Then this guide is for you! Note that this guide only covers how to *create* posts. If you're looking for help on how to publish/remove/edit posts, see the [Content Management Guide]()!
 
-## Sections
+# Sections
 - Getting Started
 - Creating Your Own Posts
   - Naming
@@ -13,14 +11,14 @@ Are you interested in writing content for the SFUCO website (or are being forced
   - Getting Your Post On the Website
 - *Aside*: How the sfuco.ca content works / "Why do I have to use a text editor"
 
-## Getting Started
+# Getting Started
 You'll need the following to work with the content on the website:
 - A **text editor**. While you can technically use the built-in notepad on your computer, it won't be a pretty experience. Some free and better ones are listed below:
   - [Atom](https://atom.io/)
   - [VS Code](https://code.visualstudio.com/)
 
-## Creating Your Own Posts
-### Naming
+# Creating Your Own Posts
+## Naming
 In order for posts to be recognized, they *must* adhere to the following **naming convention**:
 
 ` yyyy-mm-dd-title.md `
@@ -29,7 +27,7 @@ An example filename is `2018-01-01-mypost.md`. The date (yyyy-mm-dd) that you fi
 
 [**Note**: When creating a post to advertise an upcoming concert for the term (i.e. a post for the Upcoming Concert section of the home page), use the date of the concert instead of the current date.]
 
-### Metadata
+## Metadata
 Every post begins with [YAML Front Matter](https://jekyllrb.com/docs/frontmatter/). This contains the metadata the website needs to be able to know such as what the title is, and what kind of post it is. The YAML Front Matter section consists of a set of variables and the corresponding values assigned to them. This section is enclosed by a pair of `---`. Below is the YAML Front Matter for the X: Part I Concert Post:
 
 ![X1 YAML Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/yaml_example.png)
@@ -50,7 +48,7 @@ Why is there no `date`? Recall (from the previous section) that your file must f
 
 [**Important**: If you need to use apostrophes in any of the above, enclose all the text in " " (e.g. `title`: "A Midsummer Night's Dream")]
 
-#### YAML In Action
+### YAML In Action
 The screenshots below show what the YAML Front Matter affects on the site:
 
 ![Link Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/news_link_example.png)
@@ -67,10 +65,10 @@ The screenshots below show what the YAML Front Matter affects on the site:
 
 <br>
 
-### Writing the Content
+## Writing the Content
 Writing content is easy! Just start typing away below the YAML Front Matter's closing `---`. Everything you type here will show up in the post's body on the webpage. Need to format your content? Markdown files have special (and easy!) syntax to help you add formatting to your post. This [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) has most of the syntax that you should need!
 
-### Previewing Your Post
+## Previewing Your Post
 If you've formatted your post with Markdown syntax, you generally won't be able to see what it will actually look like until it's rendered by a browser. To see your formatting in action, you can copy the body (everything below the YAML Front Matter) of your post into [this website](http://markdownlivepreview.com/).
 
 Alternatively, if you're using one of the text editors listed above, here are some plugins/tools you can add that will let you view your rendered Markdown files in real time:
@@ -84,7 +82,7 @@ When you've finished writing your post, just send it over to one of the SFUCO we
 
 ---
 
-## *Aside*: How the sfuco.ca content works / "Why do I have to use a text editor"
+# *Aside*: How the sfuco.ca content works / "Why do I have to use a text editor"
 Virtually all of the content on the website is stored in [markdown](https://en.wikipedia.org/wiki/Markdown) files. These are basically simple text files that allow for metadata and formatting through specific syntax. The best way to work with plain text files such as these is through text editors. Here's one of the markdown files for one of the posts on the website:
 
 ![Markdown Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/markdown_example.png)
