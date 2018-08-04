@@ -6,18 +6,18 @@ Are you interested in writing content for the SFUCO website (or are being forced
 ## Sections
 - Getting Started
 - Creating Your Own Posts
- - Naming
- - Metadata
- - Writing the Content
- - Previewing Your Post
- - Getting Your Post On the Website
+  - Naming
+  - Metadata
+  - Writing the Content
+  - Previewing Your Post
+  - Getting Your Post On the Website
 - *Aside*: How the sfuco.ca content works / "Why do I have to use a text editor"
 
 ## Getting Started
 You'll need the following to work with the content on the website:
 - A **text editor**. While you can technically use the built-in notepad on your computer, it won't be a pretty experience. Some free and better ones are listed below:
- - [Atom](https://atom.io/)
- - [VS Code](https://code.visualstudio.com/)
+  - [Atom](https://atom.io/)
+  - [VS Code](https://code.visualstudio.com/)
 
 ## Creating Your Own Posts
 ### Naming
@@ -34,8 +34,8 @@ Posts on sfuco.ca use the following five YAML variables:
 
 - `title`: The post title
 - `category`: Determines where the post will show up. Standard categories are as follows:
- - *news*: Shows up on the news page (if recent, will also show up on **latest news** section on the front page)
- - *feature*: Shows up on the front page **upcoming concert** section
+  - *news*: Shows up on the news page (if recent, will also show up on **latest news** section on the front page)
+  - *feature*: Shows up on the front page **upcoming concert** section
 - `img`: Filename of the image to be used as the thumbnail/header for the post [Note: Only specify the filename (e.g. `img.jpg`) not the full path to the image]
 - `layout`: Determines the layout of the full post page
 - `summary`: The text that gets shown on the links to the full post
