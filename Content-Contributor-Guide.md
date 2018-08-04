@@ -23,12 +23,18 @@ You'll need the following to work with the content on the website:
 ### Naming
 In order for posts to be recognized, they *must* adhere to the following **naming convention**:
 
-` **yyyy-mm-dd-title.md** `
+` yyyy-mm-dd-title.md `
 
-An example filename is `2018-01-01-mypost.md`.
+An example filename is `2018-01-01-mypost.md`. The date (yyyy-mm-dd) that you fill in here will be the date associated with the post. 
+
+[**Note**: When creating a post to advertise an upcoming concert for the term (i.e. a post for the Upcoming Concert section of the home page), use the date of the concert instead of the current date.]
 
 ### Metadata
-Every post begins with [YAML Front Matter](https://jekyllrb.com/docs/frontmatter/). This contains the metadata the website needs to be able to know such as what the title is, and what kind of post it is. The YAML Front Matter section consists of a set of variables and the corresponding values assigned to them. This section is enclosed by a pair of `---`. Below is the YAML Front Matter for the example post above:
+Every post begins with [YAML Front Matter](https://jekyllrb.com/docs/frontmatter/). This contains the metadata the website needs to be able to know such as what the title is, and what kind of post it is. The YAML Front Matter section consists of a set of variables and the corresponding values assigned to them. This section is enclosed by a pair of `---`. Below is the YAML Front Matter for the X: Part I Concert Post:
+
+![X1 YAML Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/yaml_example.png)
+
+> *YAML Front Matter example. Note the opening and closing `---`*
 
 Posts on sfuco.ca use the following five YAML variables:
 
@@ -40,7 +46,26 @@ Posts on sfuco.ca use the following five YAML variables:
 - `layout`: Determines the layout of the full post page
 - `summary`: The text that gets shown on the links to the full post
 
+Why is there no `date`? Recall (from the previous section) that your file must follow the naming convention: `yyyy-mm-dd-title-.md`. The date that you enter in here is what shows up for the post!
+
 [**Important**: If you need to use apostrophes in any of the above, enclose all the text in " " (e.g. `title`: "A Midsummer Night's Dream")]
+
+#### YAML In Action
+The screenshots below show what the YAML Front Matter affects on the site:
+
+![Link Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/news_link_example.png)
+
+> **News Link** [`title`: "X - Part I", `category`: news, `img`: x1.png, `summary`: "The first of two concerts celebrating a decade of SFUCO!"]
+> An example of a news link on the Latest News section of the front page. The *four* most recent news posts show up here. The news page contains similar links to all posts
+
+<br>
+
+![Feature Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/feature_example.png)
+
+> **Feature** [`title`: "X - Part II", `category`: feature, ...]  
+> Posts with a category set to *feature* show up in the Upcoming Concert section of the front page   
+
+<br>
 
 ### Writing the Content
 Writing content is easy! Just start typing away below the YAML Front Matter's closing `---`. Everything you type here will show up in the post's body on the webpage. Need to format your content? Markdown files have special (and easy!) syntax to help you add formatting to your post. This [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) has most of the syntax that you should need!
@@ -55,12 +80,18 @@ Alternatively, if you're using one of the text editors listed above, here are so
 ### Getting Your Post On the Website
 When you've finished writing your post, just send it over to one of the SFUCO website managers who'll be able to post it on the website for you. If you happen to be one of the website managers yourself, you can move on to the [Content Management Guide]().
 
+<br><br>
+
 ---
 
 ## *Aside*: How the sfuco.ca content works / "Why do I have to use a text editor"
 Virtually all of the content on the website is stored in [markdown](https://en.wikipedia.org/wiki/Markdown) files. These are basically simple text files that allow for metadata and formatting through specific syntax. The best way to work with plain text files such as these is through text editors. Here's one of the markdown files for one of the posts on the website:
 
+![Markdown Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/markdown_example.png)
+
 Not too complicated, huh? When someone goes through the website and clicks the link for that post, their web browser will receive the markdown file above and process it. Here's what they'll end up seeing after all that:
+
+![Markdown Example](https://github.com/sfuco/sfuco.github.io/blob/master/docs/img/markdown_example.png)
 
 You might be asking why you couldn't just use something like Microsoft Word. The problem with Word is that it's a word *processor*. Word processors provide a lot of functionality for composing documents and to keep things tidy, they encode a lot of special metadata in the background. A lot of this metadata stored in word documents/files can actually only be used by word processors (which is why you can't open a .doc/.docx file on just *any* computer)! So if you hand a word document to the website, it wouldn't be able to understand it.
 
