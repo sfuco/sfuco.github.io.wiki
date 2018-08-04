@@ -1,4 +1,4 @@
-#SFUCO Webpage Wiki.
+# SFUCO Webpage Wiki.
 You've found the wiki for the SFUCO webpage! 
 
 ## For content contributors
